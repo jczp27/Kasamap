@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Kasamap",
+  "short_name": "Kasamap",
+  "description": "Plataforma inmobiliaria en mapa para alquiler y venta de propiedades.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#28a745",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "712x712",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
